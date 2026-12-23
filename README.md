@@ -1,23 +1,19 @@
 # screenplay-ai-optimizer
 
-A single-entry Codex Skill that preserves the original Simplify Screenplay and Tiaoyue Director workflows, then applies a narrowly scoped eye-visual safety pass and regression checks.
+剧本 AI 制作前处理总控 Skill。总控入口位于根目录 `SKILL.md`；两个原始 Skill 作为独立依赖保留，不把它们压缩改写成摘要。
 
-## Version
-2.1.0 (baseline-preserving workflow)
+## 目录
 
-## Important behavior
-- If an approved final AI production script already exists, treat it as the immutable baseline. Do not rerun either original Skill over the whole script.
-- Only patch explicit human-eye self-emission risks; preserve natural environmental reflections and all established supernatural creature/character effects.
-- Lock dialogue, action lines, character tables, numbering, scheduling, scene-count fields, audio-source fields, bilingual identity notes, and formatting.
-- Review agents are read-only and must not rewrite the master script.
+- `SKILL.md`：唯一总控入口。
+- `skills/simplify-script/SKILL.md`：原始简化剧本 Skill。
+- `skills/tiaoyue-director/`：跳跃导演 Skill 及其 references/agents。
+- `references/original-tiaoyue-package/`：跳跃导演 V1.2.1 原始部署包完整归档。
+- `agents/`：四个只读校对 Agent。
+- `docs/`：流程、版本和变更记录。
 
-## Planned repository layout
-- `SKILL.md`: single entry point and orchestration rules.
-- `references/original-simplify/SKILL.md`: original Simplify Screenplay Skill, verbatim.
-- `references/original-tiaoyue-package/`: original Tiaoyue Director package, verbatim.
-- `agents/`: read-only QA roles.
-- `manifest.json`: file hashes and provenance.
+## 执行模式
 
-Call from Codex with `$screenplay-ai-optimizer`.
+- 只有原始剧本：简化剧本 → 跳跃导演 → 冻结基线 → 眼部专项最小修正 → 只读校对。
+- 已有认可最终稿：直接冻结为基线，只做眼部专项最小修正，不重跑前两个 Skill。
 
-This repository is initialized with the project contract. The full source bundle and exact source-file preservation must be committed before treating this repository as a production-ready installation.
+原始 Skill 文件按只读依赖管理。修改原 Skill 必须单独升版本并记录差异。

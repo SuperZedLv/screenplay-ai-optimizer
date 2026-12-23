@@ -1,0 +1,47 @@
+{
+  "template": true,
+  "evidence_level": "configuration_only",
+  "run_id": null,
+  "execution_mode": "assisted",
+  "status": "INTAKE",
+  "scope": {
+    "market": null,
+    "range": null,
+    "card_cutoff": null,
+    "aspect_ratio": null,
+    "duration_seconds": null
+  },
+  "versions": {
+    "source": null,
+    "clean_script": null,
+    "timeline": null,
+    "final_video": null
+  },
+  "capabilities": [],
+  "tasks": [],
+  "shots": [],
+  "issues": [],
+  "repairs": [],
+  "budget": {
+    "unit": null,
+    "authorized_limit": null,
+    "spent": 0,
+    "reserved": 0,
+    "unknown_cost_tasks": []
+  },
+  "limits": {
+    "max_repairs_per_shot": 2,
+    "max_project_repair_rounds": 3
+  },
+  "review": {
+    "visual": "unverified",
+    "audio": "unverified",
+    "coverage_intervals": [],
+    "final_export_reviewed": false
+  },
+  "human_interventions": [],
+  "state_history": [],
+  "deliverables": [],
+  "evidence": [],
+  "next_action": null
+}

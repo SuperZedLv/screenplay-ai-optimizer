@@ -1,8 +1,6 @@
 # 原始参考文件
 
-此目录用于保存原始 Skill 与导演 Agent V1.2.1 的未修改参考资料。
+- [双语剧本简化 Skill](../skills/simplify-script/SKILL.md) 按原文收录。
+- [跳跃导演 V1.2.1 原始部署包](original-tiaoyue-package/) 保留完整文件。总控调用的副本位于 [skills/tiaoyue-director](../skills/tiaoyue-director/)。
 
-- `original-simplify/SKILL.md`：原始双语剧本简化 Skill，必须逐字保留。
-- `original-tiaoyue-package/`：跳跃导演 Agent V1.2.1 标准部署包解压内容，原文不修改。
-
-注意：眼部专项规则属于本项目新增约束，不得反向修改上述原始规则文件。
+眼部专项规则由总控维护。原始 Skill 和导演部署包作为只读依赖。
