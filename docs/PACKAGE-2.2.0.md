@@ -1,6 +1,6 @@
 # screenplay-ai-optimizer 2.2.0 包清单
 
-本清单对应仓库 `main` 分支 2.2.0。仓库当前树包含 48 个文件（按 Git tree 中 blob 项计数，不含目录节点）。
+本清单对应仓库 `main` 分支 2.2.0。仓库当前树包含 49 个文件（按 Git tree 中 blob 项计数，不含目录节点）。
 
 - [总控入口](../SKILL.md)
 - [原始简化剧本 Skill](../skills/simplify-script/SKILL.md)（只读依赖）
